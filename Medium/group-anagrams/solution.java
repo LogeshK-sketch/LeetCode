@@ -1,25 +1,16 @@
 class Solution {
+
+    public static String sort(String s){
+        char[] arr = s.toCharArray();
+        Arrays.sort(arr);
+        return new String(arr);
+    }
     public List<List<String>> groupAnagrams(String[] strs) {
 
-        HashMap<String, List<String>> map = new HashMap<>();
-
-        for (String word : strs) {
-            int[] freq = new int[26];
-
-            for (char c : word.toCharArray()) {
-                freq[c - 'a']++;
-            }
-
-            StringBuilder key = new StringBuilder();
-
-            for (int count : freq) {
-                key.append('#').append(count);
-            }
-
-            String k = key.toString();
-
-            map.putIfAbsent(k, new ArrayList<>());
-            map.get(k).add(word);
+        HashMap<String,List<String>> map = new HashMap<>();
+        for (String k: strs){
+            map.putIfAbsent(sort(k),new ArrayList<>());
+            map.get(sort(k)).add(k);
         }
 
         return new ArrayList<>(map.values());
