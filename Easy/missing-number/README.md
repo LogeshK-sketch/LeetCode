@@ -2,7 +2,7 @@
 - **Difficulty:** Easy
 - **Language:** java
 - **LeetCode:** https://leetcode.com/problems/missing-number/
-- **Submission ID:** 1964312113
-- **Memory:** 47600000
+- **Submission ID:** 1964311249
+- **Memory:** 47220000
 ## Solution
 See [solution.java](./solution.java).
