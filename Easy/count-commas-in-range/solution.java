@@ -9,7 +9,14 @@ class Solution {
                 countDigit++;
                 j/=10;
             }
-            count += (countDigit - 1)/3;
+            if(countDigit < 4){
+                count = 0;
+            }
+            else if(countDigit < 7){
+                count++;
+            }else if(countDigit > 7){
+                count+=2;
+            }
         }
         return count;
     }
