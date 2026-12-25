@@ -2,42 +2,25 @@ class Solution {
     public double findMedianSortedArrays(int[] nums1, int[] nums2) {
         int m = nums1.length;
         int n = nums2.length;
+        int[] nums3 = new int[m+n];
+        int j = 0;
+
+        for(int i = 0; i<m; i++)
+            nums3[j++] = nums1[i];
         
-        if(m > n){
-            return findMedianSortedArrays(nums2, nums1);
-        }
+        for(int i = 0; i<n; i++)
+            nums3[j++] = nums2[i];
+        
+        Arrays.sort(nums3);
 
-        int low = 0;
-        int high = m;
-        int half = (n+m+1)/2;
+        double result = 0;
+        if(nums3.length%2 == 0)
+            result = (double)(nums3[nums3.length/2]+nums3[nums3.length/2 - 1])/2.0;
+        else
+            result = nums3[nums3.length/2];
 
-        while(low <= high){
-            int i = low + (high-low) / 2;
-            int j = half - i;
-            
-            int left1  = (i == 0) ? Integer.MIN_VALUE : nums1[i - 1];
-            int right1 = (i == m) ? Integer.MAX_VALUE : nums1[i];
+        if(result == -0.5) return (double)0;
 
-            int left2  = (j == 0) ? Integer.MIN_VALUE : nums2[j - 1];
-            int right2 = (j == n) ? Integer.MAX_VALUE : nums2[j];
-
-            if(left1 <= right2 && left2 <= right1){
-                if((m+n)%2 == 1){
-                    return Math.max(left1, left2);
-                }
-
-                int maxLeft = Math.max(left1, left2);
-                int minRight = Math.min(right1, right2);
-
-                return (maxLeft + minRight) / 2.0;
-            }
-            else if(left1 > right2){
-                high = i-1;
-            }
-            else{
-                low = i + 1;
-            }
-        }
-        return 0.0;
-        }
+        return result;
     }
+}
