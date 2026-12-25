@@ -1,38 +1,32 @@
 class Solution {
     public String reverseByType(String s) {
-        char[] arr = s.toCharArray();
+        StringBuilder s1 = new StringBuilder();
+        StringBuilder s2 = new StringBuilder();
 
-        int i = 0, j = arr.length-1;
-
-        while (i<j){
-            while (i < j && !Character.isLetter(arr[i])) i++;
-            while (i < j && !Character.isLetter(arr[j])) j--;
-
-            if (i < j){
-                char temp = arr[i];
-                arr[i] = arr[j];
-                arr[j] = temp;
-                i++;
-                j--;
+        for (char ch: s.toCharArray()){
+            if (Character.isLetter(ch)){
+                s1.append(ch);
+            }else if(!Character.isDigit(ch)){
+                s2.append(ch);
             }
         }
 
-        i = 0;
-        j = arr.length-1;
+        s1.reverse();
+        s2.reverse();
 
-        while (i<j){
-            while (i < j && (Character.isLetter(arr[i]) || Character.isDigit(arr[i]))) i++;
-            while (i < j && (Character.isLetter(arr[j]) || Character.isDigit(arr[j]))) j--;
-
-            if (i < j){
-                char temp = arr[i];
-                arr[i] = arr[j];
-                arr[j] = temp;
-                i++;
-                j--;
+        int d1 = 0;
+        int d2 = 0;
+        char k[] = s.toCharArray();
+        for (int i = 0; i<s.length(); i++){
+            if (Character.isLetter(k[i])){
+                k[i] = s1.charAt(d1);
+                d1++;
+            }else if(!Character.isDigit(k[i])){
+                k[i] = s2.charAt(d2);
+                d2++;
             }
         }
 
-        return new String(arr);
+        return new String(k);
     }
 }
