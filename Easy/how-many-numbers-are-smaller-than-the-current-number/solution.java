@@ -1,15 +1,14 @@
 class Solution {
     public int[] smallerNumbersThanCurrent(int[] nums) {
-        int[] arr = nums.clone();
-        Arrays.sort(arr);
-
-        HashMap<Integer, Integer> map = new HashMap<>();
+        int[] arr = new int[nums.length];
         for (int i = 0; i<nums.length; i++){
-            map.putIfAbsent(arr[i],i);
-        }
-        
-        for (int i = 0; i<nums.length; i++){
-            arr[i] = map.get(nums[i]);
+            int min = 0;
+            for (int j = 0; j<nums.length; j++){
+                if (nums[i] > nums[j]){
+                    min++;
+                }
+            }
+            arr[i] = min;
         }
         return arr;
     }
