@@ -2,8 +2,8 @@
 - **Difficulty:** Easy
 - **Language:** java
 - **LeetCode:** https://leetcode.com/problems/two-sum/
-- **Submission ID:** 1967334214
+- **Submission ID:** 1967332550
 - **Runtime:** 45
-- **Memory:** 46688000
+- **Memory:** 47160000
 ## Solution
 See [solution.java](./solution.java).
