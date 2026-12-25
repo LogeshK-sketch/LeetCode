@@ -6,6 +6,7 @@ class Solution {
         return new String(arr);
     }
     public List<List<String>> groupAnagrams(String[] strs) {
+        List<List<String>> list = new ArrayList<>();
 
         HashMap<String,List<String>> map = new HashMap<>();
         for (String k: strs){
