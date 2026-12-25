@@ -1,9 +1,9 @@
 # Two Sum
 - **Difficulty:** Easy
-- **Language:** java
+- **Language:** c
 - **LeetCode:** https://leetcode.com/problems/two-sum/
-- **Submission ID:** 1967332550
-- **Runtime:** 45
-- **Memory:** 47160000
+- **Submission ID:** 1865218283
+- **Runtime:** 100
+- **Memory:** 8948000
 ## Solution
-See [solution.java](./solution.java).
+See [solution.c](./solution.c).
