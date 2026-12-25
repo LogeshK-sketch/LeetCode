@@ -1,9 +1,9 @@
 # Median of Two Sorted Arrays
 - **Difficulty:** Hard
-- **Language:** cpp
+- **Language:** java
 - **LeetCode:** https://leetcode.com/problems/median-of-two-sorted-arrays/
-- **Submission ID:** 2188718939
+- **Submission ID:** 2126658191
 - **Runtime:** 1
-- **Memory:** 95432000
+- **Memory:** 48756000
 ## Solution
-See [solution.cpp](./solution.cpp).
+See [solution.java](./solution.java).
