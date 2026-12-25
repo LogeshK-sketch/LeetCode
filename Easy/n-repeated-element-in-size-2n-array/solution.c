@@ -1,10 +1,15 @@
 int repeatedNTimes(int* nums, int numsSize) {
-    int n = numsSize-1;
-    
-    if(nums[0] == nums[n]) return nums[0];
-    for(int i = 0;i<n;i++){
-        if(nums[i] == nums[i+1]) return nums[i];
-        if(nums[i] == nums[i+2]) return nums[i];
+    int n = numsSize/2;
+
+    int arr[10000] = {0};
+
+    for(int i = 0;i<numsSize;i++){
+        arr[nums[i]]++;
     }
-    return nums[0];
+    for(int i = 0;i<10000;i++){
+        if(arr[i] == n){
+            return i;
+        }
+    }
+    return 0;
 }
