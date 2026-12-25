@@ -2,8 +2,8 @@
 - **Difficulty:** Easy
 - **Language:** java
 - **LeetCode:** https://leetcode.com/problems/minimum-common-value/
-- **Submission ID:** 2031422454
-- **Runtime:** 3
-- **Memory:** 80420000
+- **Submission ID:** 2031417962
+- **Runtime:** 14
+- **Memory:** 88600000
 ## Solution
 See [solution.java](./solution.java).
