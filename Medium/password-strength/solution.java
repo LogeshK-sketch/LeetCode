@@ -1,55 +1,19 @@
 class Solution {
-    public static int passwordStrength(String password) {
-    int strength = 0;
+    public int passwordStrength(String password) {
+        int point = 0;
 
-    int lowerMask = 0;
-    int upperMask = 0;
-    int digitMask = 0;
-    int specialMask = 0;
+        HashSet<Character> ch = new HashSet<>();
 
-    for (char ch : password.toCharArray()) {
-
-        if (ch >= 'a' && ch <= 'z') {
-            int bit = 1 << (ch - 'a');
-
-            if ((lowerMask & bit) == 0) {
-                strength += 1;
-                lowerMask |= bit;
-            }
+        for (char i: password.toCharArray()){
+            ch.add(i);
+        }
+        for (char i: ch){
+            if (Character.isUpperCase(i)) point += 2;
+            else if (Character.isLowerCase(i)) point++;
+            else if (Character.isDigit(i)) point += 3;
+            else point += 5;
         }
 
-        else if (ch >= 'A' && ch <= 'Z') {
-            int bit = 1 << (ch - 'A');
-
-            if ((upperMask & bit) == 0) {
-                strength += 2;
-                upperMask |= bit;
-            }
-        }
-
-        else if (ch >= '0' && ch <= '9') {
-            int bit = 1 << (ch - '0');
-
-            if ((digitMask & bit) == 0) {
-                strength += 3;
-                digitMask |= bit;
-            }
-        }
-
-        else {
-            int pos = "!@#$".indexOf(ch);
-
-            if (pos != -1) {
-                int bit = 1 << pos;
-
-                if ((specialMask & bit) == 0) {
-                    strength += 5;
-                    specialMask |= bit;
-                }
-            }
-        }
+        return point;
     }
-
-    return strength;
-}
 }
