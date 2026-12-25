@@ -2,8 +2,8 @@
 - **Difficulty:** Easy
 - **Language:** c
 - **LeetCode:** https://leetcode.com/problems/n-repeated-element-in-size-2n-array/
-- **Submission ID:** 1872041082
-- **Runtime:** 2
-- **Memory:** 10280000
+- **Submission ID:** 1872031098
+- **Runtime:** 4
+- **Memory:** 10604000
 ## Solution
 See [solution.c](./solution.c).
