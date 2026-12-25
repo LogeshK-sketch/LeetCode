@@ -2,7 +2,7 @@
 - **Difficulty:** Medium
 - **Language:** java
 - **LeetCode:** https://leetcode.com/problems/search-in-rotated-sorted-array/
-- **Submission ID:** 2010187568
-- **Memory:** 43680000
+- **Submission ID:** 2010180225
+- **Memory:** 44028000
 ## Solution
 See [solution.java](./solution.java).
