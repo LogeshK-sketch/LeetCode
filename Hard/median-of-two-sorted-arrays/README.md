@@ -2,8 +2,8 @@
 - **Difficulty:** Hard
 - **Language:** java
 - **LeetCode:** https://leetcode.com/problems/median-of-two-sorted-arrays/
-- **Submission ID:** 2126658191
-- **Runtime:** 1
-- **Memory:** 48756000
+- **Submission ID:** 2126168299
+- **Runtime:** 8
+- **Memory:** 49108000
 ## Solution
 See [solution.java](./solution.java).
