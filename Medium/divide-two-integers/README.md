@@ -1,9 +1,8 @@
 # Divide Two Integers
 - **Difficulty:** Medium
-- **Language:** java
+- **Language:** c
 - **LeetCode:** https://leetcode.com/problems/divide-two-integers/
-- **Submission ID:** 2009257500
-- **Runtime:** 1
-- **Memory:** 42400000
+- **Submission ID:** 1867845057
+- **Memory:** 8296000
 ## Solution
-See [solution.java](./solution.java).
+See [solution.c](./solution.c).
