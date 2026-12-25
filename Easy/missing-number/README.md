@@ -1,8 +1,8 @@
 # Missing Number
 - **Difficulty:** Easy
-- **Language:** java
+- **Language:** c
 - **LeetCode:** https://leetcode.com/problems/missing-number/
-- **Submission ID:** 1964311249
-- **Memory:** 47220000
+- **Submission ID:** 1872024867
+- **Memory:** 9084000
 ## Solution
-See [solution.java](./solution.java).
+See [solution.c](./solution.c).
