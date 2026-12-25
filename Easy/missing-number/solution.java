@@ -1,13 +1,15 @@
 class Solution {
     public int missingNumber(int[] nums) {
         int len = nums.length;
-        int sum1 = 0,sum2 = 0;
+        boolean[] arr = new boolean[len+1];
         for(int i:nums){
-            sum1 += i;
+            arr[i] = true;
         }
-        for(int i = 0; i <= len; i++){
-            sum2 += i;
+        for(int i = 1; i<=len; i++){
+            if(arr[i]!=true){
+                return i;
+            }
         }
-        return sum2-sum1;
+        return 0;
     }
 }
