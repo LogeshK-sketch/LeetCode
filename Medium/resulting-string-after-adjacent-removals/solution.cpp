@@ -1,15 +1,14 @@
-constexpr int N=1e5;
-char t[N];
 class Solution {
 public:
-    static string resultingString(string& s) {
-        int n=0;
-        for (char c : s) {
-            if (n>0 && (abs(t[n-1]-c)==1 || abs(t[n-1]-c)==25) )
-                n--;  // cancel with last character in result string
-            else 
-                t[n++]=c;
+    string resultingString(string s) {
+        string res = "";
+        for(char c: s){
+            if(!res.empty() && (abs(res.back()-c) == 1 || abs(res.back()-c) == 25)){
+                res.pop_back();
+            }else{
+                res.push_back(c);
+            }
         }
-        return string(t, t+n);
+        return res;
     }
 };
