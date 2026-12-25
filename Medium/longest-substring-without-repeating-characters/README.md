@@ -2,8 +2,8 @@
 - **Difficulty:** Medium
 - **Language:** java
 - **LeetCode:** https://leetcode.com/problems/longest-substring-without-repeating-characters/
-- **Submission ID:** 2122620528
-- **Runtime:** 70
-- **Memory:** 48072000
+- **Submission ID:** 2122613516
+- **Runtime:** 170
+- **Memory:** 48164000
 ## Solution
 See [solution.java](./solution.java).
