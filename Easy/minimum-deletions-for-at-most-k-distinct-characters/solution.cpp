@@ -1,24 +1,30 @@
 class Solution {
 public:
     int minDeletion(string s, int k) {
-        unordered_map<char, int> mp;
+        vector<int> counts(26);
         for(char c: s){
-            mp[c]++;
+            counts[c-'a']++;
         }
 
-        vector<int> v;
-        for(auto it: mp){
-            v.push_back(it.second);
+        int count = 0;
+        for(int i: counts){
+            if(i != 0){
+                count++;
+            }
         }
 
-        sort(v.begin(), v.end());
+        if(count <= k) return 0;
 
-        int deletions = 0;
-        int n = v.size();
+        sort(counts.begin(), counts.end());
+        counts.erase(remove(counts.begin(), counts.end(), 0), counts.end());
 
-        for(int i = 0; i<n - k; i++){
-            deletions += v[i];
+        int d = 0, i = 0;
+
+        while(count > k){
+            d += counts[i];
+            i++;
+            count--;
         }
-        return deletions;
+        return d;
     }
 };
